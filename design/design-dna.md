@@ -6,7 +6,7 @@ A fast, zero-dependency static portfolio for Krishna Khong (UNSW Computer Scienc
 
 ## Uses that dominate
 
-1. **Assess engineering credibility in 15 seconds**: scan core stack, architecture depth, live demos, and test discipline across `Relay Desk`, `EPI Trainer`, `ai-eval-checker`, and `netregister`.
+1. **Assess engineering credibility in 15 seconds**: scan core stack, architecture depth, live demos, and test discipline across `job-workbench`, `Relay Desk`, `EPI Trainer`, and `netregister`.
 2. **Inspect proof & contact**: jump straight to GitHub repositories, live demos, or `krishna@khong.dev` on both desktop and 320px mobile.
 3. **Read background & legal pages**: experience timeline, education, and Discord bot ToS/Privacy pages.
 

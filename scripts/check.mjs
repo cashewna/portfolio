@@ -118,7 +118,7 @@ const contentChecks = [
   [home.includes('/static/images/relay-desk.webp'), 'home: Relay Desk screenshot'],
   [home.includes('/static/images/epi-trainer.webp'), 'home: EPI Trainer screenshot'],
   [home.includes('https://github.com/cashewna/ticket-queue'), 'home: ticket-queue link'],
-  [home.includes('https://github.com/cashewna/ai-eval-checker'), 'home: ai-eval-checker link'],
+  [home.includes('https://github.com/cashewna/job-workbench'), 'home: job-workbench link'],
   [home.includes('https://github.com/cashewna/netregister'), 'home: netregister link'],
   [home.includes('https://github.com/cashewna/bee-gitops'), 'home: bee-gitops link'],
   [home.includes('https://demo.ticket-queue.khong.dev'), 'home: ticket-queue live URL'],

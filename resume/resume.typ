@@ -102,6 +102,16 @@
 #section("Selected Projects")
 
 #entry-head(
+  link("https://github.com/cashewna/job-workbench")[job-workbench],
+  "Java (Spring Boot / Quarkus) · Rust · TypeScript · OpenAPI",
+)
+#bullets((
+  [Implemented one OpenAPI 3.1 contract, Flyway SQLite WAL schema, and deterministic scoring rubric across 7 interchangeable backends (Spring Boot & Quarkus JVM/GraalVM Native, Rust Axum, Node/Bun Hono) and 3 frontends (React 19, SolidJS 2, Angular 22), with SEEK API scraping, evidence uploads, and Typst PDF export.],
+  [Verified parity across all 7 backend targets via a shared OpenAPI contract suite, cross-stack Playwright E2E matrix, and reproducible k6/hyperfine benchmarks (Rust 6.6 ms cold start / 10.1 MiB RSS / 206.9 rps; Quarkus Native 19x faster startup than JVM; SolidJS 30.05 KiB gzip).],
+))
+
+#v(2.5pt)
+#entry-head(
   link("https://github.com/cashewna/ticket-queue")[Relay Desk (`ticket-queue`)],
   "TypeScript · Node · Fastify · PostgreSQL",
   subtitle: link("https://demo.ticket-queue.khong.dev")[demo.ticket-queue.khong.dev],
@@ -130,16 +140,6 @@
 #bullets((
   [Implemented an ARP and TCP port local network asset register in Rust with SQLite migrations and idempotent MAC-keyed upserts preserving `first_seen` history.],
   [Enforced target-network allow-listing before sending packets (exit code `2` on violation); verified by 5 rootless integration tests and an isolated multi-container Docker Compose ARP lab proof.],
-))
-
-#v(2.5pt)
-#entry-head(
-  link("https://github.com/cashewna/ai-eval-checker")[ai-eval-checker],
-  "TypeScript · Node.js (Zero Dependencies)",
-)
-#bullets((
-  [Built an offline evaluation harness scoring IT ticket classification and reply drafting against a 52-ticket hand-labelled golden set across 6 classes, generating per-class precision/recall/F1, confusion matrices, and failure diagnostics.],
-  [Verified by 60 automated unit tests and a zero-network CI reproducibility check (`env -u`).],
 ))
 
 #section("Self-Hosted Infrastructure & SecOps")
@@ -175,7 +175,7 @@
 #section("Technical Skills")
 #text(size: 8.4pt)[
   *Languages:* TypeScript / JavaScript, Rust, Java, C / C++, Python, SQL \
-  *Systems & Web:* Node.js, Fastify, Spring Boot, React, PostgreSQL, SQLite, Linux (NixOS), Windows, macOS \
+  *Systems & Web:* Node.js, Fastify, Hono, Spring Boot, Quarkus, Axum, React, SolidJS, Angular, PostgreSQL, SQLite, Linux (NixOS), Windows, macOS \
   *Infra, SecOps & Observability:* Kubernetes (`k3s`), Argo CD, OpenTofu / Terraform, Docker, Proxmox VE, Traefik, Caddy, OpenBao, CrowdSec, Tailscale / Headscale, Stalwart, AWS SES, Gitea, VictoriaMetrics, Grafana, Alertmanager, Blackbox Exporter \
-  *Testing & CI:* GitHub Actions CI, Vitest, JUnit 5, `node --test`, `cargo test`, deterministic fixtures
+  *Testing & CI:* GitHub Actions CI, Vitest, JUnit 5, Playwright, k6, `node --test`, `cargo test`, deterministic fixtures
 ]

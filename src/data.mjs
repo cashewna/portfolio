@@ -10,7 +10,7 @@ export const site = {
   resume: '/static/resume.pdf',
   ogImage: '/static/og-image.png',
   location: 'Sydney, Australia',
-  updated: '14 November 2026',
+  updated: '9 December 2026',
 };
 
 export const hero = {
@@ -28,7 +28,7 @@ export const hero = {
 };
 
 export const about = [
-  'I build small, complete systems with explicit state, real databases, and automated tests: a TypeScript and PostgreSQL service desk with an append-only audit trail, a Spring Boot Java study console, an offline LLM evaluation harness, and a Rust ARP asset register.',
+  'I build small, complete systems with explicit state, real databases, and automated tests: a multi-stack job-search workbench benchmarked across 7 backends and 3 frontends, a TypeScript and PostgreSQL service desk with an append-only audit trail, a Spring Boot Java study console, and a Rust ARP asset register.',
   'I also run the platform these demos live on: an Always Free Oracle Cloud ARM node provisioned with OpenTofu on NixOS, running single-node k3s reconciled by Argo CD, VictoriaMetrics and Grafana observability, OpenBao secrets, CrowdSec, Headscale/Tailscale mesh access, and a Stalwart mail stack with AWS SES fallback.',
   'At UNSW I have worked across C, C++, Python, Java, TypeScript and Rust, writing unit, integration, and end-to-end test suites in GitHub Actions CI. Outside coursework, software support and five years on the retail floor trained me to reproduce failures methodically and explain technical trade-offs without jargon.',
 ];
@@ -146,26 +146,27 @@ export const projects = [
     ],
   },
   {
-    name: 'ai-eval-checker',
-    repo: 'ai-eval-checker',
-    kicker: 'Evaluation harness',
+    name: 'job-workbench',
+    repo: 'job-workbench',
+    kicker: 'Multi-stack workbench & benchmark',
     description:
-      'An evaluation harness for IT ticket classification and reply drafting. It scores output against a committed, hand-labelled golden set of 52 tickets across 6 classes and lets you read every failure individually.',
+      'A local-first job-search workbench for portal scraping, commute and skill-fit scoring, application tracking with evidence uploads, cover-letter generation, and Typst PDF export, implemented identically across 7 backends and 3 frontends.',
     detail:
-      'A deterministic rules baseline runs offline with no API key and zero dependencies; a provider interface leaves room for a live model without changing the scoring path.',
-    metrics: ['60 unit tests', '52 golden tickets', '0 dependencies'],
-    stack: ['TypeScript', 'Zero dependencies', 'CI fixtures'],
+      'All implementations share one OpenAPI 3.1 contract, SQLite WAL migrations, and deterministic scoring fixtures, verified by a 7-target contract suite, Playwright E2E matrix, and k6/hyperfine benchmarks.',
+    metrics: ['7 backends · 3 frontends', 'Rust 6.6ms / 10.1 MiB', 'Quarkus Native 19x'],
+    stack: ['Rust / Axum', 'Spring Boot / Quarkus', 'TypeScript / Hono', 'React / Solid / Angular', 'SQLite'],
     preview: {
-      title: 'Offline golden-set CLI output',
+      title: 'Reproducible benchmark highlights (2,000-row SQLite)',
       lines: [
-        '$ node src/cli.js eval --fixtures',
-        'MODE: fixtures (offline replay, rules-baseline, network: no)',
-        'Tickets 52 | matched 52 | multi-label 3 | invalid 0',
-        'Primary accuracy 0.558 · micro F1 0.561 · macro F1 0.548',
+        'rust-axum      6.6 ms cold | 10.1 MiB RSS | 206.9 rps read | 12.8k rps write',
+        'bun-hono      21.1 ms cold | 39.7 MiB RSS |  46.7 rps read | 11.5k rps write',
+        'quarkus-nat   50.2 ms cold | 50.0 MiB RSS | 19x faster startup vs JVM',
+        'solid-app     30.05 KiB gz | 48.0 ms FCP  | 7/7 contract targets PASS',
       ],
     },
     links: [
-      { label: 'GitHub', href: 'https://github.com/cashewna/ai-eval-checker' },
+      { label: 'GitHub', href: 'https://github.com/cashewna/job-workbench' },
+      { label: 'Benchmark report', href: 'https://github.com/cashewna/job-workbench/blob/main/benchmarks/results/BENCHMARK_REPORT.md' },
     ],
   },
   {
@@ -246,6 +247,7 @@ export const skills = [
       'Unit, integration & E2E testing',
       'GitHub Actions CI',
       'Vitest & JUnit 5',
+      'Playwright & k6 benchmarks',
       'node --test & cargo test',
       'Deterministic fixtures',
     ],
@@ -253,11 +255,11 @@ export const skills = [
   {
     label: 'Systems & platforms',
     items: [
-      'PostgreSQL',
-      'SQLite',
-      'Node / Fastify',
-      'React / Vite',
-      'Spring Boot',
+      'PostgreSQL & SQLite',
+      'Node / Fastify / Hono',
+      'React / SolidJS / Angular',
+      'Spring Boot / Quarkus',
+      'Rust / Axum',
       'Linux (NixOS) / macOS / Windows',
     ],
   },
