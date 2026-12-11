@@ -14,7 +14,6 @@ export const site = {
 };
 
 export const hero = {
-  eyebrow: 'Sydney, Australia · UNSW Computer Science',
   headlineLines: ['A true master', 'is an eternal', 'student.'],
   intro:
     'Computer Science student at UNSW building tested systems in TypeScript, Rust, Java, and SQL, backed by self-hosted Kubernetes (k3s) infrastructure, software support, and five years of customer operations.',
@@ -24,11 +23,12 @@ export const hero = {
     { label: 'Core stack', value: 'TypeScript, Rust, Java, C/C++, SQL' },
     { label: 'Infra', value: 'k3s, Argo CD, OpenTofu, VictoriaMetrics' },
     { label: 'Target', value: 'Graduate software & systems roles' },
+    { label: 'Status', value: 'Open to graduate SWE roles' },
   ],
 };
 
 export const about = [
-  'I build small, complete systems with explicit state, real databases, and automated tests: a multi-stack job-search workbench benchmarked across 7 backends and 3 frontends, a TypeScript and PostgreSQL service desk with an append-only audit trail, a Spring Boot Java study console, and a Rust ARP asset register.',
+  'I build small, complete systems with explicit state, PostgreSQL and SQLite persistence, and automated tests: a multi-stack job-search workbench benchmarked across 7 backends and 3 frontends, a TypeScript and PostgreSQL service desk with an append-only audit trail, a Spring Boot Java study console, and a Rust ARP asset register.',
   'I also run the platform these demos live on: an Always Free Oracle Cloud ARM node provisioned with OpenTofu on NixOS, running single-node k3s reconciled by Argo CD, VictoriaMetrics and Grafana observability, OpenBao secrets, CrowdSec, Headscale/Tailscale mesh access, and a Stalwart mail stack with AWS SES fallback.',
   'At UNSW I have worked across C, C++, Python, Java, TypeScript and Rust, writing unit, integration, and end-to-end test suites in GitHub Actions CI. Outside coursework, software support and five years on the retail floor trained me to reproduce failures methodically and explain technical trade-offs without jargon.',
 ];
@@ -82,7 +82,6 @@ export const projects = [
   {
     name: 'Relay Desk',
     repo: 'ticket-queue',
-    kicker: 'Service-desk application',
     description:
       'An IT service-desk ticketing app built with strict TypeScript on Node, PostgreSQL with SQL migrations, role-based access, an append-only audit trail, and an SLA clock computed from a documented policy.',
     detail:
@@ -119,7 +118,6 @@ export const projects = [
   {
     name: 'EPI Trainer',
     repo: 'epi-trainer',
-    kicker: 'Study console',
     description:
       'A local study console for Elements of Programming Interviews in Java: a React workspace, a spaced-review scheduler and a Spring Boot judge that compiles and runs Java against the EPIJudge test data.',
     detail:
@@ -135,8 +133,8 @@ export const projects = [
     preview: {
       title: 'Judge workspace & verification',
       lines: [
-        'Statement · Hint ladder · Vim/Java editor · Spaced review',
-        '96 Vitest + 33 JUnit 5 tests · returns first failing input/actual',
+        'Statement, hint ladder, Vim/Java editor, spaced review',
+        '96 Vitest + 33 JUnit 5 tests; returns first failing input/actual',
       ],
     },
     accessNote: 'Read-only public demo. Run and full access are password-gated.',
@@ -148,12 +146,11 @@ export const projects = [
   {
     name: 'job-workbench',
     repo: 'job-workbench',
-    kicker: 'Multi-stack workbench & benchmark',
     description:
       'A local-first job-search workbench for portal scraping, commute and skill-fit scoring, application tracking with evidence uploads, cover-letter generation, and Typst PDF export, implemented identically across 7 backends and 3 frontends.',
     detail:
       'All implementations share one OpenAPI 3.1 contract, SQLite WAL migrations, and deterministic scoring fixtures, verified by a 7-target contract suite, Playwright E2E matrix, and k6/hyperfine benchmarks.',
-    metrics: ['7 backends · 3 frontends', 'Rust 6.6ms / 10.1 MiB', 'Quarkus Native 19x'],
+    metrics: ['7 backends, 3 frontends', 'Rust 6.6ms / 10.1 MiB', 'Quarkus Native 19x'],
     stack: ['Rust / Axum', 'Spring Boot / Quarkus', 'TypeScript / Hono', 'React / Solid / Angular', 'SQLite'],
     preview: {
       title: 'Reproducible benchmark highlights (2,000-row SQLite)',
@@ -172,7 +169,6 @@ export const projects = [
   {
     name: 'netregister',
     repo: 'netregister',
-    kicker: 'Network asset register',
     description:
       'An asset register for a single local network segment. It discovers hosts with ARP, checks configured TCP ports, stores them in SQLite, and tracks what equipment is on the network and when it was last seen.',
     detail:
@@ -206,25 +202,25 @@ export const infrastructure = {
   cards: [
     {
       label: 'Cluster & GitOps',
-      title: 'k3s · Argo CD · OpenTofu · OpenBao',
+      title: 'k3s, Argo CD, OpenTofu, OpenBao',
       description:
         'OpenTofu enforces Always Free OCI tenancy quotas and budget guardrails. Argo CD reconciles Traefik ingress, cert-manager DNS-01 TLS certificates, and External Secrets synced from OpenBao.',
     },
     {
       label: 'Observability & alerting',
-      title: 'VictoriaMetrics · Grafana · Blackbox',
+      title: 'VictoriaMetrics, Grafana, Blackbox',
       description:
         'vmagent, vmalert, Alertmanager, node-exporter, kube-state-metrics, and blackbox-exporter probe public HTTPS endpoints, mail ports, OpenBao seal state, and certificate expiry.',
     },
     {
       label: 'Mail & cloud fallback',
-      title: 'Stalwart · Bulwark · AWS SES',
+      title: 'Stalwart, Bulwark, AWS SES',
       description:
         'Self-hosted Stalwart mail server and Bulwark JMAP webmail on Oracle Cloud, paired with an OpenTofu-managed AWS SES (ap-southeast-2) IAM/SMTP relay for resilient outbound delivery.',
     },
     {
       label: 'SecOps & prior homelab',
-      title: 'CrowdSec · Headscale · Proxmox VE',
+      title: 'CrowdSec, Headscale, Proxmox VE',
       description:
         'CrowdSec firewall bouncer and self-hosted Headscale/Tailscale control plane protect the live host; built on prior Proxmox VE homelab VMs running Caddy, Gitea, Plex, and automated media services.',
     },
@@ -270,9 +266,9 @@ export const skills = [
       'OpenTofu / Terraform',
       'Oracle Cloud & AWS SES',
       'VictoriaMetrics & Grafana',
-      'Traefik · Caddy · OpenBao',
-      'CrowdSec · Tailscale / Headscale',
-      'Stalwart · Proxmox VE · Gitea',
+      'Traefik, Caddy, OpenBao',
+      'CrowdSec, Tailscale / Headscale',
+      'Stalwart, Proxmox VE, Gitea',
     ],
   },
   {

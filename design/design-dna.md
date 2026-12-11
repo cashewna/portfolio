@@ -13,9 +13,9 @@ A fast, zero-dependency static portfolio for Krishna Khong (UNSW Computer Scienc
 ## This product is
 
 - **Technical** — leads with systems, databases, state machines, and automated testing.
-- **Quiet** — lets typography, code/architecture proof, and spacing do the work.
+- **Restrained** — lets typography, code/architecture proof, and spacing do the work.
 - **Honest** — no inflated metrics, no fake star ratings, no buzzwords.
-- **High-contrast** — effortless to read in both light and dark environments.
+- **High-contrast** — crisp white (`#ffffff`) light surface and deep midnight-blue (`#0b101b`) + Ayu orange (`#ffa759`) dark surface, separated by hairline borders rather than nested card boxes.
 - **Fast** — zero runtime JS bloat, instant navigation on 320px mobile and 1280px desktop.
 
 ## This product is not
@@ -29,8 +29,8 @@ A fast, zero-dependency static portfolio for Krishna Khong (UNSW Computer Scienc
 - Contrast: body text >= 7:1, muted >= 4.5:1, label-on-accent >= 4.5:1.
 - Every interactive element has default / hover / focus-visible states.
 - 320px wide is a first-class width with working section navigation.
-- Copy is real sentences derived from `~/Projects/career-ops/cv.md` and public repos.
-- Architecture and project previews show real system structure (state transitions, schemas, CLI output, or live UI captures).
+- Copy is straightforward prose derived from `~/Projects/career-ops/cv.md` and public repos.
+- Architecture and project previews show actual system structure (state transitions, schemas, CLI output, or live UI captures).
 
 ## Reference points (and what to take from each)
 
